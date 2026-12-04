@@ -7,181 +7,211 @@
       "key": "eyebrow-caps@app/globals.css",
       "rule": "eyebrow-caps",
       "file": "app/globals.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "glass@app/globals.css",
       "rule": "glass",
       "file": "app/globals.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/banner.png",
       "rule": "heavy-image",
       "file": "docs/banner.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero-banner.png",
       "rule": "heavy-image",
       "file": "docs/hero-banner.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/alley-wat-arun-view.jpg",
       "rule": "heavy-image",
       "file": "public/about/alley-wat-arun-view.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/bangkok-waterfront.jpg",
       "rule": "heavy-image",
       "file": "public/about/bangkok-waterfront.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/dr-non-thammasat.jpg",
       "rule": "heavy-image",
       "file": "public/about/dr-non-thammasat.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/foodstalls-at-night.jpg",
       "rule": "heavy-image",
       "file": "public/about/foodstalls-at-night.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/open-space-oldtown.jpg",
       "rule": "heavy-image",
       "file": "public/about/open-space-oldtown.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/safe-city-night.jpg",
       "rule": "heavy-image",
       "file": "public/about/safe-city-night.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/shophouses-midnight.jpg",
       "rule": "heavy-image",
       "file": "public/about/shophouses-midnight.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/about/temples-everywhere.jpg",
       "rule": "heavy-image",
       "file": "public/about/temples-everywhere.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/bang-krachao.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/bang-krachao.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/charoen-krung.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/charoen-krung.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/hero.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/hero.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/kudi-chin.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/kudi-chin.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/nang-loeng.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/nang-loeng.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/rattanakosin.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/rattanakosin.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/sam-phraeng.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/sam-phraeng.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/songwad.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/songwad.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/talad-noi.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/talad-noi.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/heritage/photos/yaowarat.jpg",
       "rule": "heavy-image",
       "file": "public/heritage/photos/yaowarat.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/images/historic-core.png",
       "rule": "heavy-image",
       "file": "public/images/historic-core.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@public/images/ratchathewi.png",
       "rule": "heavy-image",
       "file": "public/images/ratchathewi.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "html-lang@app/layout.tsx",
       "rule": "html-lang",
       "file": "app/layout.tsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "index-key@app/heritage/RegisterLede.tsx",
       "rule": "index-key",
       "file": "app/heritage/RegisterLede.tsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "lang-th@app/i18n/LangToggle.tsx",
       "rule": "lang-th",
       "file": "app/i18n/LangToggle.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "neon-glow@app/globals.css",
       "rule": "neon-glow",
       "file": "app/globals.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "shadow-everything@app/globals.css",
       "rule": "shadow-everything",
       "file": "app/globals.css",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "type-scale@app/globals.css",
       "rule": "type-scale",
       "file": "app/globals.css",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     }
   ]
 }
