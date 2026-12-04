@@ -6,7 +6,7 @@ const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
   // Override default ignores of eslint-config-next.
-  globalIgnores([
+  globalIgnores([".non-slop/", 
     // Default ignores of eslint-config-next:
     ".next/**",
     "out/**",
