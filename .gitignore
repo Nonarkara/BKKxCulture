@@ -55,3 +55,6 @@ worlds/*/data/
 worlds/*/region/
 worlds/*/arnis_world_map.png
 worlds/*/icon.png
+
+# non-slop render screenshots
+non-slop-shots/
